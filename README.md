@@ -1,4 +1,3 @@
-# Dynamic_Ensemble_Selection
 # Dynamic Ensemble Selection for Weak Supervision  
 
 Este projeto implementa **Comitês Dinâmicos de Classificação** para a combinação de funções de rotulagem em um cenário de **supervisão fraca**.  
